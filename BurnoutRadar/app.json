@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "BurnoutRadar",
+    "slug": "burnoutradar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6956D8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.burnoutradar.app"
+    },
+    "android": {
+      "package": "com.burnoutradar.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#6956D8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sharing",
+      [
+        "expo-notifications",
+        {
+          "color": "#6956D8"
+        }
+      ]
+    ]
+  }
+}
